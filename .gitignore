@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Artifacts (generated at runtime)
+artifacts/*.pkl
+artifacts/*.csv
+
+# Logs
+logs.log
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plots
+*.png
+
+# Distribution
+dist/
+build/
+*.egg-info/
